@@ -12,6 +12,6 @@
         "php": ">=7.2.0",
         "doctrine/orm": "^2.6",
         "symfony/dependency-injection": "^4.2",
-        "symfony/config": "^4.2"
+        "symfony/config": "^5.4"
     }
 }
